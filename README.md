@@ -144,4 +144,4 @@ Haql-insight delegates reservoir simulation to the `haql-rs` binary when availab
 
 ## License
 
-Proprietary. All rights reserved.
+MIT. See [LICENSE](LICENSE).

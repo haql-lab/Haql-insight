@@ -1,8 +1,10 @@
 from setuptools import setup, find_packages
 
 setup(
-    name="Haql-insight",
+    name="haql-insight",
     version="0.2.0",
+    license="MIT",
+    url="https://github.com/haql-lab/Haql-insight",
     description="Pipeline Data Intelligence — Anomaly Detection & Pattern Recognition",
     long_description="Haql-insight: Pipeline Data Intelligence with anomaly detection, pattern recognition, forecasting, and secure multi-provider AI routing.",
     author="haql",
